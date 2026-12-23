@@ -1,0 +1,6 @@
+.container { padding: 20px; }
+.main-heading, .page-title, .section-title { margin-bottom: 12px; }
+.page-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.slug, .subtitle-box { margin-bottom: 8px; }
+.image-container { display: flex; flex-wrap: wrap; gap: 12px; }
+.image-container img { width: 160px; height: 110px; object-fit: cover; border-radius: 8px; }
