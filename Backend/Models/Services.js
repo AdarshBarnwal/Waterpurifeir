@@ -1,23 +1,16 @@
 import { model, Schema } from "mongoose";
 
-const Services = new Schema({
-      heading: {
-        type: String
+const Services = new Schema(
+  {
+    img: {
+      type: String,
     },
-    subHeading: {
-        type: String
+    description: {
+      type: String,
     },
-    sections: [
-        {
-            img: {
-                type: String
-            },
-            description: {
-                type: String
-            }
-        }
-    ]
-}, { timestamps: true });
+  },
+  { timestamps: true },
+);
 
 const Services_card = model("Services_card", Services);
 

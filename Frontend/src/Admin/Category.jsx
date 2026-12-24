@@ -2,8 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
 
-// Field names match Models/Category.js
-const emptyCategory = { name: "", discription: "", image: "", capacity: "" };
+const emptyCategory = { image: "", capacity: "" };
 
 const fields = [
   { name: "image", label: "Image URL", placeholder: "https://example.com/image.jpg" },

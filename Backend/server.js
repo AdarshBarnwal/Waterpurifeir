@@ -6,9 +6,8 @@ import connectDB from "./config/DB.js";
 import Banner from "./models/Banner.js";
 import Category from "./models/Category.js";
 import Banner2 from "./models/Banner2.js";
-import Services_card from "./models/Services.js";
 import Banner3 from "./models/Banner3.js";
-import WhyChooseWaterjet from "./models/WhyChooseWaterjet.js";
+import Services_card from "./Models/Services.js";
 
 dotenv.config();
 
@@ -70,7 +69,7 @@ app.post("/add-banner2", async (req, res) => {
 });
 
 // 4. Services Card API
-app.post("/add-services-card", async (req, res) => {
+app.post("/add-services", async (req, res) => {
   try {
     const data = new Services_card(req.body);
     await data.save();

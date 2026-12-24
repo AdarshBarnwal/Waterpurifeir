@@ -3,14 +3,13 @@ import "./Dashboard.css";
 import { Navigate, Route, Routes, useLocation, useNavigate } from "react-router-dom";
 import Category from "./Category";
 import Addbanner from "./Addbanner";
-import SectionsForm from "./SectionsForm";
+import Services from "./Services";
 const sidebar = [
   { name: "🖼️  Banner", link: "/admin/banner" },
   { name: "🖼️  Banner 2", link: "/admin/banner2" },
   { name: "🖼️  Banner 3", link: "/admin/banner3" },
   { name: "📂  Categories", link: "/admin/category" },
-  { name: "🃏  Services Card", link: "/admin/services-card" },
-  { name: "💧  Why Choose Waterjet", link: "/admin/why-choose-waterjet" },
+  { name: "🃏  Services Card", link: "/admin/services-card" }
 ];
 
 function Dashboard() {
@@ -64,35 +63,8 @@ function Dashboard() {
           <Route path="/banner" element={<Addbanner key="banner" title="Banner" endpoint="add-banner" />} />
           <Route path="/banner2" element={<Addbanner key="banner2" title="Banner 2" endpoint="add-banner2" />} />
           <Route path="/banner3" element={<Addbanner key="banner3" title="Banner 3" endpoint="add-banner3" />} />
-          <Route path="/category" element={<Category />} />
-          <Route
-            path="/services-card"
-            element={
-              <SectionsForm
-                key="services"
-                title="Services Card"
-                endpoint="add-services-card"
-                sectionFields={[
-                  { name: "img", label: "Image URL", type: "url" },
-                  { name: "description", label: "Description" },
-                ]}
-              />
-            }
-          />
-          <Route
-            path="/why-choose-waterjet"
-            element={
-              <SectionsForm
-                key="why"
-                title="Why Choose Waterjet"
-                endpoint="add-why-choose-waterjet"
-                sectionFields={[
-                  { name: "title", label: "Title" },
-                  { name: "description", label: "Description" },
-                ]}
-              />
-            }
-          />
+          <Route path="/category" element={<Category key="banner3" title="Banner 3" endpoint="add-banner3" />} />
+          <Route path="services-card" element={<Services key="Service" title="Services" endpoint="add-services-card" />} />
         </Routes>
       </div>
     </div>
@@ -100,3 +72,4 @@ function Dashboard() {
 }
 
 export default Dashboard;
+  
